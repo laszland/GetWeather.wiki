@@ -29,3 +29,7 @@ But [Moment.js](https://momentjs.com/docs/#/parsing/utc/) has interesting build-
 
 ## Graph
 I'm planning to use [react-native-svg-chart](https://www.npmjs.com/package/react-native-svg-charts) for rendering the historical data on the statistic screen.
+
+
+## Autocomplete Components in React-Native
+This [video](https://www.youtube.com/watch?v=UFiTL8lAktU) is a nice introduction to how can you set up and use [react-native-google-autocomplete](https://www.npmjs.com/package/react-native-google-autocomplete) in your project.
