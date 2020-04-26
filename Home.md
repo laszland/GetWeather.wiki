@@ -33,3 +33,7 @@ I'm planning to use [react-native-svg-chart](https://www.npmjs.com/package/react
 
 ## Autocomplete Components in React-Native
 This [video](https://www.youtube.com/watch?v=UFiTL8lAktU) is a nice introduction to how can you set up and use [react-native-google-autocomplete](https://www.npmjs.com/package/react-native-google-autocomplete) in your project.
+
+
+## Store data on the device
+In order not to ask the user at every start of the app about the location, we can store data on the device in the AsyncStorage.
